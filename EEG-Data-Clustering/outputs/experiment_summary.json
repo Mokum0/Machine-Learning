@@ -1,0 +1,51 @@
+{
+  "rows": 8064,
+  "features": 32,
+  "selected_k": 3,
+  "pca_explained_variance_ratio": [
+    0.590039725198249,
+    0.22780771584287685
+  ],
+  "cluster_counts": {
+    "0": 320,
+    "1": 7464,
+    "2": 280
+  },
+  "metrics": [
+    {
+      "k": 2,
+      "silhouette": 0.562754,
+      "davies_bouldin": 0.902697,
+      "calinski_harabasz": 1970.402429,
+      "inertia": 207366.380153
+    },
+    {
+      "k": 3,
+      "silhouette": 0.562191,
+      "davies_bouldin": 0.805104,
+      "calinski_harabasz": 2419.029478,
+      "inertia": 161261.758316
+    },
+    {
+      "k": 4,
+      "silhouette": 0.172311,
+      "davies_bouldin": 1.291129,
+      "calinski_harabasz": 2397.672249,
+      "inertia": 136357.752485
+    },
+    {
+      "k": 5,
+      "silhouette": 0.173049,
+      "davies_bouldin": 1.197712,
+      "calinski_harabasz": 2267.021355,
+      "inertia": 121422.229683
+    },
+    {
+      "k": 6,
+      "silhouette": 0.160712,
+      "davies_bouldin": 1.226417,
+      "calinski_harabasz": 2194.174464,
+      "inertia": 109273.65864
+    }
+  ]
+}
