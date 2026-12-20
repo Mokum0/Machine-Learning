@@ -18,10 +18,11 @@ The course follows the official course description while extending the content w
 • ML-11: Applications I                                                                                                                                                                                                        
 • ML-12: Applications II                                                                                                                                                                                                       
 # Repository Includes
-💻 Laboratory Exercises
-🐍 Python Source Code
-📝 Assignments
-🚀 Course Projects
-📚 Additional Learning Resources
+💻 Laboratory Exercises                                                                                                                                                                                                         
+🐍 Python Source Code                                                                                                                                                                                                           
+📝 Assignments                                                                                                                                                                                                                  
+🚀 Course Projects                                                                                                                                                                                                            
+📚 Additional Learning Resources  
+
 
 ⭐ Research • Teaching • Innovation
